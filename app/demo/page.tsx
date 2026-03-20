@@ -273,7 +273,7 @@ const FullResults: React.FC<{
               </CardHeader>
               <CardContent>
                 <div className="space-y-3">
-                  {result.suggestions.map((suggestion, index) => (
+                  {result.suggestions.map((suggestion: { dimension: string; tip: string }, index: number) => (
                     <div key={index} className="flex items-start gap-3">
                       <div className="w-6 h-6 rounded-full bg-[#C8FF2E]/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                         <span className="text-[#C8FF2E] text-sm font-bold">{index + 1}</span>
